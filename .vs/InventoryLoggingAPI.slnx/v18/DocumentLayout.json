@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\middlewares\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\middlewares\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\services\\dbcontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\services\\dbcontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\services\\idbcontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\services\\idbcontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\middlewares\\requestresponseloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\middlewares\\requestresponseloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\services\\iloggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\services\\iloggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\models\\apilog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\models\\apilog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\dtos\\inventoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\dtos\\inventoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\dtos\\inventorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\dtos\\inventorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\inventoryloggingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\inventoryloggingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|c:\\users\\admin\\source\\repos\\inventoryloggingapi\\inventoryloggingapi\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229195AB-E919-F99A-9241-5CED22AF77FF}|InventoryLoggingAPI\\InventoryLoggingAPI.csproj|solutionrelative:inventoryloggingapi\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 364,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbContextService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\DbContextService.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Services\\DbContextService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\DbContextService.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Services\\DbContextService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:12:50.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILoggingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\ILoggingService.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Services\\ILoggingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\ILoggingService.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Services\\ILoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:11:14.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RequestResponseLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Middlewares\\RequestResponseLoggingMiddleware.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwEQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:49.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Program.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Program.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAgwGgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:13:04.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GlobalExceptionHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Middlewares\\GlobalExceptionHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Middlewares\\GlobalExceptionHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Middlewares\\GlobalExceptionHandlerMiddleware.cs*",
+              "RelativeToolTip": "InventoryLoggingAPI\\Middlewares\\GlobalExceptionHandlerMiddleware.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T08:45:40.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDbContextService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\IDbContextService.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Services\\IDbContextService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\IDbContextService.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Services\\IDbContextService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:17:58.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:59.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoggingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\LoggingService.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Services\\LoggingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Services\\LoggingService.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Services\\LoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:12:23.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:24:49.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InventoryUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\InventoryUpdateDto.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\DTOs\\InventoryUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\InventoryUpdateDto.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\DTOs\\InventoryUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:59:19.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiLog.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\ApiLog.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Models\\ApiLog.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\ApiLog.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Models\\ApiLog.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:27.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:17:28.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InventoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\InventoryCreateDto.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\DTOs\\InventoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\DTOs\\InventoryCreateDto.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\DTOs\\InventoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:57:35.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\appsettings.json",
+              "RelativeToolTip": "InventoryLoggingAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T06:37:21.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAApwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:17:54.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:38.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InventoryLoggingAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\InventoryLoggingAPI.csproj",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\InventoryLoggingAPI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\InventoryLoggingAPI.csproj",
+              "RelativeToolTip": "InventoryLoggingAPI\\InventoryLoggingAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAlwBUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T05:56:52.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\User.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:16:43.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\Inventory.cs",
+              "RelativeDocumentMoniker": "InventoryLoggingAPI\\Models\\Inventory.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InventoryLoggingAPI\\InventoryLoggingAPI\\Models\\Inventory.cs",
+              "RelativeToolTip": "InventoryLoggingAPI\\Models\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:05:18.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
